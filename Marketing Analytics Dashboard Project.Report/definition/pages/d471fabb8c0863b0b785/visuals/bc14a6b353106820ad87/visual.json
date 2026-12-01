@@ -163,13 +163,6 @@
                 }
               }
             },
-            "end": {
-              "expr": {
-                "Literal": {
-                  "Value": "4500000000D"
-                }
-              }
-            },
             "show": {
               "expr": {
                 "Literal": {
