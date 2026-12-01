@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "983f144e0ee1b6a03208",
   "position": {
-    "x": 1103.2017961025604,
-    "y": 0,
+    "x": 1153.4864585505575,
+    "y": 11.403698984827809,
     "z": 4000,
-    "height": 101.95688518542146,
-    "width": 417.69803149314282,
+    "height": 101.79910251984811,
+    "width": 389.40618901589067,
     "tabOrder": 3000
   },
   "visual": {
@@ -36,7 +36,49 @@
     "objects": {
       "general": [
         {
-          "properties": {}
+          "properties": {
+            "filter": {
+              "filter": {
+                "Version": 2,
+                "From": [
+                  {
+                    "Name": "p",
+                    "Entity": "Period Filter",
+                    "Type": 0
+                  }
+                ],
+                "Where": [
+                  {
+                    "Condition": {
+                      "In": {
+                        "Expressions": [
+                          {
+                            "Column": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Source": "p"
+                                }
+                              },
+                              "Property": "Period Filter"
+                            }
+                          }
+                        ],
+                        "Values": [
+                          [
+                            {
+                              "Literal": {
+                                "Value": "'MTD'"
+                              }
+                            }
+                          ]
+                        ]
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
         }
       ],
       "shapeCustomRectangle": [

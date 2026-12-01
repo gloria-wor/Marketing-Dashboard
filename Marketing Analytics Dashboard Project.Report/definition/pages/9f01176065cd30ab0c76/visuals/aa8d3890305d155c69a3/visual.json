@@ -2,12 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "aa8d3890305d155c69a3",
   "position": {
-    "x": 238.57487999373186,
-    "y": 0.31954973715565416,
+    "x": 232.38822692957672,
+    "y": 0.73144330247195788,
     "z": 20000,
-    "height": 108.16154642733862,
-    "width": 203.59820503969621,
-    "tabOrder": 6000
+    "height": 117.4746580875305,
+    "width": 281.95529818744052
   },
   "visual": {
     "visualType": "slicer",
@@ -50,7 +49,49 @@
       ],
       "general": [
         {
-          "properties": {}
+          "properties": {
+            "filter": {
+              "filter": {
+                "Version": 2,
+                "From": [
+                  {
+                    "Name": "d",
+                    "Entity": "dim_client",
+                    "Type": 0
+                  }
+                ],
+                "Where": [
+                  {
+                    "Condition": {
+                      "In": {
+                        "Expressions": [
+                          {
+                            "Column": {
+                              "Expression": {
+                                "SourceRef": {
+                                  "Source": "d"
+                                }
+                              },
+                              "Property": "client_name"
+                            }
+                          }
+                        ],
+                        "Values": [
+                          [
+                            {
+                              "Literal": {
+                                "Value": "'Nova Home Renovations'"
+                              }
+                            }
+                          ]
+                        ]
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
         }
       ],
       "header": [

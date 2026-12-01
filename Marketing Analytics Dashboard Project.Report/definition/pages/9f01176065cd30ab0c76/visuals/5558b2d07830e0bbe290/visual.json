@@ -6,7 +6,8 @@
     "y": 6.6039430050893477,
     "z": 8000,
     "height": 42.5,
-    "width": 501
+    "width": 501,
+    "tabOrder": 1000
   },
   "visualGroup": {
     "displayName": "Group 5",

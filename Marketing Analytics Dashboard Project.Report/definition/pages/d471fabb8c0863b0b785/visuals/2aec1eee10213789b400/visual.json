@@ -282,13 +282,6 @@
                 }
               }
             },
-            "end": {
-              "expr": {
-                "Literal": {
-                  "Value": "910000000D"
-                }
-              }
-            },
             "titleText": {
               "expr": {
                 "Literal": {
