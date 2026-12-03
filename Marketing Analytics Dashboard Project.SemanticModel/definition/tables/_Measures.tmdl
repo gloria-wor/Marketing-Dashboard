@@ -490,7 +490,7 @@ table _Measures
 			SUMX(
 			    FILTER(
 			        'fact_campaign_budget_daily',
-			        RELATED('dim_platform'[platform_name]) IN {"Google Ads", "Meta Ads", "TikTok Ads"}
+			        RELATED('dim_client'[client_name]) IN {"Lush Skin Studio", "Pawsome Pet Supplies", "Bright Smile Dental", "Nova Home Renovations", "Urban Roast Coffee", "Acme Fitness Co", "Sunesis Ads", "Unkown client"}
 			    ),
 			    'fact_campaign_budget_daily'[daily_budget_kes]
 			)
@@ -546,8 +546,23 @@ table _Measures
 			VAR _Perc = DIVIDE(_Spent, _Budget, 0)
 			VAR _PercText = FORMAT(_Perc, "0%")
 			
-			VAR _SpentFormatted = IF(_Spent >= 1000000000, FORMAT(_Spent / 1000000000, "0.00") & "bn", FORMAT(_Spent / 1000000, "#,##0") & "M")
-			VAR _BudgetFormatted = IF(_Budget >= 1000000000, FORMAT(_Budget / 1000000000, "0.00") & "bn", FORMAT(_Budget / 1000000, "#,##0") & "M")
+			VAR _SpentFormatted =
+			    SWITCH(
+			        TRUE(),
+			        ABS(_Spent) >= 1000000000,    FORMAT(_Spent / 1000000000, "0.00") & "bn",
+			        ABS(_Spent) >= 1000000,       FORMAT(_Spent / 1000000, "#,##0.0") & "M",
+			        ABS(_Spent) >= 1000,          FORMAT(_Spent / 1000, "#,##0.0") & "K",
+			        FORMAT(_Spent, "#,##0")
+			    )
+			
+			VAR _BudgetFormatted =
+			    SWITCH(
+			        TRUE(),
+			        ABS(_Budget) >= 1000000000,    FORMAT(_Budget / 1000000000, "0.00") & "bn",
+			        ABS(_Budget) >= 1000000,       FORMAT(_Budget / 1000000, "#,##0.0") & "M",
+			        ABS(_Budget) >= 1000,          FORMAT(_Budget / 1000, "#,##0.0") & "K",
+			        FORMAT(_Budget, "#,##0")
+			    )
 			
 			// The track now represents 0% to MaxPerc. Raise this if a platform can exceed 160%.
 			VAR _MaxPerc = 1.6
@@ -591,8 +606,7 @@ table _Measures
 			SUMX(
 			    FILTER(
 			        'fact_ad_performance_daily',
-			        RELATED('dim_platform'[platform_name]) IN {"Google Ads", "Meta Ads", "TikTok Ads"}
-			    ),
+			      RELATED('dim_client'[client_name]) IN {"Lush Skin Studio", "Pawsome Pet Supplies", "Bright Smile Dental", "Nova Home Renovations", "Urban Roast Coffee", "Acme Fitness Co", "Sunesis Ads", "Unkown client"}),
 			    'fact_ad_performance_daily'[Total Spend]
 			)
 		formatString: #,0.00;-#,0.00;#,0.00
@@ -1820,6 +1834,28 @@ table _Measures
 			            ClientCount & " CLIENTS"
 			        )
 		lineageTag: 4a08bd37-43e6-4e29-abc9-769c01e07dc0
+
+	measure 'Last Complete Month End' =
+			
+			VAR _LastDataDate =
+			    CALCULATE(
+			        MAX(dim_date[full_date]),
+			        FILTER(ALL(dim_date), NOT ISBLANK([Total Revenue]))
+			    )
+			RETURN
+			    IF(
+			        _LastDataDate = EOMONTH(_LastDataDate, 0),
+			        _LastDataDate,
+			        EOMONTH(_LastDataDate, -1)
+			    )
+		formatString: General Date
+		lineageTag: 6aeb9098-38d4-4d95-88ce-690d99878dd8
+
+	measure 'Is Complete Period' =
+			
+			IF(MAX(dim_date[full_date]) <= [Last Complete Month End], 1, 0)
+		formatString: 0
+		lineageTag: 41e413d3-2ded-4015-a0f6-5e163fdc07c8
 
 	column Value
 		formatString: 0

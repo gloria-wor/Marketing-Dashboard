@@ -36,49 +36,7 @@
     "objects": {
       "general": [
         {
-          "properties": {
-            "filter": {
-              "filter": {
-                "Version": 2,
-                "From": [
-                  {
-                    "Name": "p",
-                    "Entity": "Period Filter",
-                    "Type": 0
-                  }
-                ],
-                "Where": [
-                  {
-                    "Condition": {
-                      "In": {
-                        "Expressions": [
-                          {
-                            "Column": {
-                              "Expression": {
-                                "SourceRef": {
-                                  "Source": "p"
-                                }
-                              },
-                              "Property": "Period Filter"
-                            }
-                          }
-                        ],
-                        "Values": [
-                          [
-                            {
-                              "Literal": {
-                                "Value": "'MTD'"
-                              }
-                            }
-                          ]
-                        ]
-                      }
-                    }
-                  }
-                ]
-              }
-            }
-          }
+          "properties": {}
         }
       ],
       "shapeCustomRectangle": [
@@ -584,5 +542,23 @@
     },
     "drillFilterOtherVisuals": true
   },
-  "parentGroupName": "8c414880bdcc8ada22e8"
+  "parentGroupName": "8c414880bdcc8ada22e8",
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "faa58ce181f3c1dc6a5f",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Period Filter"
+              }
+            },
+            "Property": "Period Filter"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
 }

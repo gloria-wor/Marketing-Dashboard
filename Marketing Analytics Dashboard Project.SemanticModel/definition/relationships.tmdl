@@ -49,7 +49,6 @@ relationship AutoDetected_3aeef3e5-350e-471a-8fd6-893261601801
 	toColumn: dim_client.client_key
 
 relationship AutoDetected_c0b6c7db-a214-40d4-b4be-2a9b50874d12
-	isActive: false
 	fromColumn: fact_campaign_budget_daily.client_key
 	toColumn: dim_client.client_key
 
