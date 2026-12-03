@@ -2,12 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
   "name": "e9594cab9498a4c550b4",
   "position": {
-    "x": 0,
-    "y": 216.00000000000003,
+    "x": 11.946086670403743,
+    "y": 167.39684357986908,
     "z": 20000,
-    "height": 312,
-    "width": 695.99999999999989,
-    "tabOrder": 5000
+    "height": 349.93441491197785,
+    "width": 738.04349326889883
   },
   "visual": {
     "visualType": "pivotTable",
@@ -20,16 +19,16 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dim_platform"
+                      "Entity": "dim_client"
                     }
                   },
-                  "Property": "platform_name"
+                  "Property": "client_name"
                 }
               },
-              "queryRef": "dim_platform.platform_name",
-              "nativeQueryRef": "Platform",
+              "queryRef": "dim_client.client_name",
+              "nativeQueryRef": "Client",
               "active": true,
-              "displayName": "Platform"
+              "displayName": "Client"
             }
           ]
         },
@@ -57,13 +56,13 @@
         "sort": [
           {
             "field": {
-              "Measure": {
+              "Column": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "_Measures"
+                    "Entity": "dim_client"
                   }
                 },
-                "Property": "Platform Pacing Bar"
+                "Property": "client_name"
               }
             },
             "direction": "Ascending"

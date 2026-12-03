@@ -121,5 +121,21 @@ table 'Period Filter'
 		dataType: string
 		lineageTag: f23d65cc-ea2f-4db4-95f4-e93e603aa626
 
+	column Sort = ```
+			
+			SWITCH(
+			    'Period Filter'[Period Filter],
+			        "WTD", 1,
+			        "MTD", 2,
+			        "QTD", 3,
+			        "YTD", 4 
+			)
+			```
+		formatString: 0
+		lineageTag: de7222ae-ff98-47ce-8e01-9987d0590a0a
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
 	partition 'Partition_Period Filter' = calculationGroup
 

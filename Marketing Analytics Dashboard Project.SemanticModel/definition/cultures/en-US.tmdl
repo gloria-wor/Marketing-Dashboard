@@ -12985,6 +12985,9 @@ cultureInfo en-US
 			        }
 			      },
 			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
 			      "Terms": [
 			        {
 			          "client key": {
@@ -24650,9 +24653,669 @@ cultureInfo en-US
 			          }
 			        }
 			      ]
+			    },
+			    "entity__measure.dashboard_title": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Measures",
+			          "ConceptualProperty": "Dashboard Title"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dashboard title": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "title": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "dashboard designation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "designation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "dashboard name": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "dashboard award": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "dashboard call": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "dashboard heading": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "dashboard label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "award": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "call": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "heading": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "period_filter.sort": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Period Filter",
+			          "ConceptualProperty": "Sort"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sort": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "genus": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "species": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "nature": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "ilk": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "person": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "character": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
 			    }
 			  },
 			  "Relationships": {
+			    "fact_ad_performance_daily_gold_built_at_date_hierarchy_has_fact_ad_performance_daily_gold_built_at_day": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_ad_performance_daily"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ad_performance_daily.gold_built_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ad_performance_daily.gold_built_at.date_hierarchy"
+			          }
+			        },
+			        "fact_ad_performance_daily.gold_built_at.day": {
+			          "Target": {
+			            "Entity": "fact_ad_performance_daily.gold_built_at.day"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ad_performance_daily.gold_built_at.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "fact_ad_performance_daily.gold_built_at.day"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gold_built_at_date_hierarchy_have_gold_built_at_day"
+			        }
+			      ]
+			    },
+			    "fact_ad_performance_daily_gold_built_at_date_hierarchy_has_fact_ad_performance_daily_gold_built_at_month": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_ad_performance_daily"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ad_performance_daily.gold_built_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ad_performance_daily.gold_built_at.date_hierarchy"
+			          }
+			        },
+			        "fact_ad_performance_daily.gold_built_at.month": {
+			          "Target": {
+			            "Entity": "fact_ad_performance_daily.gold_built_at.month"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ad_performance_daily.gold_built_at.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "fact_ad_performance_daily.gold_built_at.month"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gold_built_at_date_hierarchy_have_gold_built_at_month"
+			        }
+			      ]
+			    },
+			    "fact_ad_performance_daily_gold_built_at_date_hierarchy_has_fact_ad_performance_daily_gold_built_at_quarter": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_ad_performance_daily"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ad_performance_daily.gold_built_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ad_performance_daily.gold_built_at.date_hierarchy"
+			          }
+			        },
+			        "fact_ad_performance_daily.gold_built_at.quarter": {
+			          "Target": {
+			            "Entity": "fact_ad_performance_daily.gold_built_at.quarter"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ad_performance_daily.gold_built_at.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "fact_ad_performance_daily.gold_built_at.quarter"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gold_built_at_date_hierarchy_have_gold_built_at_quarter"
+			        }
+			      ]
+			    },
+			    "fact_ad_performance_daily_gold_built_at_date_hierarchy_has_fact_ad_performance_daily_gold_built_at_year": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_ad_performance_daily"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ad_performance_daily.gold_built_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ad_performance_daily.gold_built_at.date_hierarchy"
+			          }
+			        },
+			        "fact_ad_performance_daily.gold_built_at.year": {
+			          "Target": {
+			            "Entity": "fact_ad_performance_daily.gold_built_at.year"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ad_performance_daily.gold_built_at.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "fact_ad_performance_daily.gold_built_at.year"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gold_built_at_date_hierarchy_have_gold_built_at_year"
+			        }
+			      ]
+			    },
+			    "fact_ad_performance_daily_gold_built_at_has_date_hierarchy": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_ad_performance_daily"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ad_performance_daily.gold_built_at": {
+			          "Target": {
+			            "Entity": "fact_ad_performance_daily.gold_built_at"
+			          }
+			        },
+			        "fact_ad_performance_daily.gold_built_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ad_performance_daily.gold_built_at.date_hierarchy"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ad_performance_daily.gold_built_at"
+			            },
+			            "Object": {
+			              "Role": "fact_ad_performance_daily.gold_built_at.date_hierarchy"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "gold_built_at_have_gold_built_at_date_hierarchy"
+			        }
+			      ]
+			    },
+			    "fact_ad_performance_daily_source_ingested_at_date_hierarchy_has_fact_ad_performance_daily_source_ingested_at_day": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_ad_performance_daily"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ad_performance_daily.source_ingested_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ad_performance_daily.source_ingested_at.date_hierarchy"
+			          }
+			        },
+			        "fact_ad_performance_daily.source_ingested_at.day": {
+			          "Target": {
+			            "Entity": "fact_ad_performance_daily.source_ingested_at.day"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ad_performance_daily.source_ingested_at.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "fact_ad_performance_daily.source_ingested_at.day"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "source_ingested_at_date_hierarchy_have_source_ingested_at_day"
+			        }
+			      ]
+			    },
+			    "fact_ad_performance_daily_source_ingested_at_date_hierarchy_has_fact_ad_performance_daily_source_ingested_at_month": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_ad_performance_daily"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ad_performance_daily.source_ingested_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ad_performance_daily.source_ingested_at.date_hierarchy"
+			          }
+			        },
+			        "fact_ad_performance_daily.source_ingested_at.month": {
+			          "Target": {
+			            "Entity": "fact_ad_performance_daily.source_ingested_at.month"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ad_performance_daily.source_ingested_at.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "fact_ad_performance_daily.source_ingested_at.month"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "source_ingested_at_date_hierarchy_have_source_ingested_at_month"
+			        }
+			      ]
+			    },
+			    "fact_ad_performance_daily_source_ingested_at_date_hierarchy_has_fact_ad_performance_daily_source_ingested_at_quarter": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_ad_performance_daily"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ad_performance_daily.source_ingested_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ad_performance_daily.source_ingested_at.date_hierarchy"
+			          }
+			        },
+			        "fact_ad_performance_daily.source_ingested_at.quarter": {
+			          "Target": {
+			            "Entity": "fact_ad_performance_daily.source_ingested_at.quarter"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ad_performance_daily.source_ingested_at.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "fact_ad_performance_daily.source_ingested_at.quarter"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "source_ingested_at_date_hierarchy_have_source_ingested_at_quarter"
+			        }
+			      ]
+			    },
+			    "fact_ad_performance_daily_source_ingested_at_date_hierarchy_has_fact_ad_performance_daily_source_ingested_at_year": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_ad_performance_daily"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ad_performance_daily.source_ingested_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ad_performance_daily.source_ingested_at.date_hierarchy"
+			          }
+			        },
+			        "fact_ad_performance_daily.source_ingested_at.year": {
+			          "Target": {
+			            "Entity": "fact_ad_performance_daily.source_ingested_at.year"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ad_performance_daily.source_ingested_at.date_hierarchy"
+			            },
+			            "Object": {
+			              "Role": "fact_ad_performance_daily.source_ingested_at.year"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "source_ingested_at_date_hierarchy_have_source_ingested_at_year"
+			        }
+			      ]
+			    },
+			    "fact_ad_performance_daily_source_ingested_at_has_date_hierarchy": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_ad_performance_daily"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_ad_performance_daily.source_ingested_at": {
+			          "Target": {
+			            "Entity": "fact_ad_performance_daily.source_ingested_at"
+			          }
+			        },
+			        "fact_ad_performance_daily.source_ingested_at.date_hierarchy": {
+			          "Target": {
+			            "Entity": "fact_ad_performance_daily.source_ingested_at.date_hierarchy"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_ad_performance_daily.source_ingested_at"
+			            },
+			            "Object": {
+			              "Role": "fact_ad_performance_daily.source_ingested_at.date_hierarchy"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "source_ingested_at_have_source_ingested_at_date_hierarchy"
+			        }
+			      ]
+			    },
+			    "fact_campaign_budget_daily_has_dim_geo": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_campaign_budget_daily"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_campaign_budget_daily": {
+			          "Target": {
+			            "Entity": "fact_campaign_budget_daily"
+			          }
+			        },
+			        "dim_geo": {
+			          "Target": {
+			            "Entity": "dim_geo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_campaign_budget_daily"
+			            },
+			            "Object": {
+			              "Role": "dim_geo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_campaign_budget_dailies_have_dim_geos"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_geo"
+			            },
+			            "Object": {
+			              "Role": "fact_campaign_budget_daily"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_geos_have_fact_campaign_budget_dailies"
+			        }
+			      ]
+			    },
+			    "fact_campaign_budget_daily_has_dim_date": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_campaign_budget_daily"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_campaign_budget_daily": {
+			          "Target": {
+			            "Entity": "fact_campaign_budget_daily"
+			          }
+			        },
+			        "dim_date": {
+			          "Target": {
+			            "Entity": "dim_date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_campaign_budget_daily"
+			            },
+			            "Object": {
+			              "Role": "dim_date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_campaign_budget_dailies_have_dim_dates"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_date"
+			            },
+			            "Object": {
+			              "Role": "fact_campaign_budget_daily"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_dates_have_fact_campaign_budget_dailies"
+			        }
+			      ]
+			    },
 			    "fact_campaign_budget_daily_has_dim_campaign": {
 			      "Binding": {
 			        "ConceptualEntity": "fact_campaign_budget_daily"
@@ -24696,6 +25359,52 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "dim_campaigns_have_fact_campaign_budget_dailies"
+			        }
+			      ]
+			    },
+			    "fact_campaign_budget_daily_has_dim_client": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_campaign_budget_daily"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_campaign_budget_daily": {
+			          "Target": {
+			            "Entity": "fact_campaign_budget_daily"
+			          }
+			        },
+			        "dim_client": {
+			          "Target": {
+			            "Entity": "dim_client"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_campaign_budget_daily"
+			            },
+			            "Object": {
+			              "Role": "dim_client"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_campaign_budget_dailies_have_dim_clients"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_client"
+			            },
+			            "Object": {
+			              "Role": "fact_campaign_budget_daily"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_clients_have_fact_campaign_budget_dailies"
 			        }
 			      ]
 			    },
@@ -25196,6 +25905,72 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "dim_accounts_have_fact_ad_performance_daily"
+			        }
+			      ]
+			    },
+			    "period_filter_has_sort": {
+			      "Binding": {
+			        "ConceptualEntity": "Period Filter"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "period_filter": {
+			          "Target": {
+			            "Entity": "period_filter"
+			          }
+			        },
+			        "period_filter.sort": {
+			          "Target": {
+			            "Entity": "period_filter.sort"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "period_filter"
+			            },
+			            "Object": {
+			              "Role": "period_filter.sort"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "period_filters_have_sorts"
+			        }
+			      ]
+			    },
+			    "dim_client_has_entity__measure_dashboard_title": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_client"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_client": {
+			          "Target": {
+			            "Entity": "dim_client"
+			          }
+			        },
+			        "entity__measure.dashboard_title": {
+			          "Target": {
+			            "Entity": "entity__measure.dashboard_title"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_client"
+			            },
+			            "Object": {
+			              "Role": "entity__measure.dashboard_title"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_clients_have_dashboard_title"
 			        }
 			      ]
 			    },
@@ -28900,200 +29675,6 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "fact_campaign_budget_daily_has_entity__measure_steady_label": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_campaign_budget_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_campaign_budget_daily": {
-			          "Target": {
-			            "Entity": "fact_campaign_budget_daily"
-			          }
-			        },
-			        "entity__measure.steady_label": {
-			          "Target": {
-			            "Entity": "entity__measure.steady_label"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_campaign_budget_daily"
-			            },
-			            "Object": {
-			              "Role": "entity__measure.steady_label"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_campaign_budget_dailies_have_steady_label"
-			        }
-			      ]
-			    },
-			    "dim_campaign_has_entity__measure_steady_label": {
-			      "Binding": {
-			        "ConceptualEntity": "dim_campaign"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_campaign": {
-			          "Target": {
-			            "Entity": "dim_campaign"
-			          }
-			        },
-			        "entity__measure.steady_label": {
-			          "Target": {
-			            "Entity": "entity__measure.steady_label"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_campaign"
-			            },
-			            "Object": {
-			              "Role": "entity__measure.steady_label"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_campaigns_have_steady_label"
-			        }
-			      ]
-			    },
-			    "fact_campaign_budget_daily_has_entity__measure_steady_bar": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_campaign_budget_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_campaign_budget_daily": {
-			          "Target": {
-			            "Entity": "fact_campaign_budget_daily"
-			          }
-			        },
-			        "entity__measure.steady_bar": {
-			          "Target": {
-			            "Entity": "entity__measure.steady_bar"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_campaign_budget_daily"
-			            },
-			            "Object": {
-			              "Role": "entity__measure.steady_bar"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_campaign_budget_dailies_have_steady_bar"
-			        },
-			        {
-			          "Verb": {
-			            "Subject": {
-			              "Role": "fact_campaign_budget_daily"
-			            },
-			            "Verbs": [
-			              {
-			                "steady": {
-			                  "State": "Generated"
-			                }
-			              }
-			            ],
-			            "PrepositionalPhrases": [
-			              {
-			                "Prepositions": [
-			                  {
-			                    "bar": {
-			                      "State": "Generated"
-			                    }
-			                  }
-			                ],
-			                "Object": {
-			                  "Role": "entity__measure.steady_bar"
-			                }
-			              }
-			            ]
-			          },
-			          "State": "Generated",
-			          "Weight": 0.95,
-			          "ID": "fact_campaign_budget_dailies_steady_bar_steady_bar"
-			        }
-			      ]
-			    },
-			    "dim_campaign_has_entity__measure_steady_bar": {
-			      "Binding": {
-			        "ConceptualEntity": "dim_campaign"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "dim_campaign": {
-			          "Target": {
-			            "Entity": "dim_campaign"
-			          }
-			        },
-			        "entity__measure.steady_bar": {
-			          "Target": {
-			            "Entity": "entity__measure.steady_bar"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_campaign"
-			            },
-			            "Object": {
-			              "Role": "entity__measure.steady_bar"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_campaigns_have_steady_bar"
-			        },
-			        {
-			          "Verb": {
-			            "Subject": {
-			              "Role": "dim_campaign"
-			            },
-			            "Verbs": [
-			              {
-			                "steady": {
-			                  "State": "Generated"
-			                }
-			              }
-			            ],
-			            "PrepositionalPhrases": [
-			              {
-			                "Prepositions": [
-			                  {
-			                    "bar": {
-			                      "State": "Generated"
-			                    }
-			                  }
-			                ],
-			                "Object": {
-			                  "Role": "entity__measure.steady_bar"
-			                }
-			              }
-			            ]
-			          },
-			          "State": "Generated",
-			          "Weight": 0.95,
-			          "ID": "dim_campaigns_steady_bar_steady_bar"
-			        }
-			      ]
-			    },
 			    "entity__measure_has_top_threshold": {
 			      "Binding": {
 			        "ConceptualEntity": "_Measures"
@@ -30690,39 +31271,6 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "fact_campaign_budget_daily_has_entity__measure_CSpend_CF": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_campaign_budget_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_campaign_budget_daily": {
-			          "Target": {
-			            "Entity": "fact_campaign_budget_daily"
-			          }
-			        },
-			        "entity__measure.CSpend_CF": {
-			          "Target": {
-			            "Entity": "entity__measure.CSpend_CF"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_campaign_budget_daily"
-			            },
-			            "Object": {
-			              "Role": "entity__measure.CSpend_CF"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_campaign_budget_dailies_have_CSpend_CF"
-			        }
-			      ]
-			    },
 			    "fact_campaign_budget_daily_has_entity__measure_CSpend_YoY_": {
 			      "Binding": {
 			        "ConceptualEntity": "fact_campaign_budget_daily"
@@ -30786,39 +31334,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "fact_campaign_budget_dailies_have_campaign_spend_PY"
-			        }
-			      ]
-			    },
-			    "fact_ad_performance_daily_has_entity__measure_revenue_CF": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_ad_performance_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ad_performance_daily": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily"
-			          }
-			        },
-			        "entity__measure.revenue_CF": {
-			          "Target": {
-			            "Entity": "entity__measure.revenue_CF"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ad_performance_daily"
-			            },
-			            "Object": {
-			              "Role": "entity__measure.revenue_CF"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_ad_performance_daily_have_revenue_CF"
 			        }
 			      ]
 			    },
@@ -31162,39 +31677,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "fact_campaign_budget_dailies_have_daily_budget_kes"
-			        }
-			      ]
-			    },
-			    "fact_campaign_budget_daily_has_client_key": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_campaign_budget_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_campaign_budget_daily": {
-			          "Target": {
-			            "Entity": "fact_campaign_budget_daily"
-			          }
-			        },
-			        "fact_campaign_budget_daily.client_key": {
-			          "Target": {
-			            "Entity": "fact_campaign_budget_daily.client_key"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_campaign_budget_daily"
-			            },
-			            "Object": {
-			              "Role": "fact_campaign_budget_daily.client_key"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_campaign_budget_dailies_have_client_keys"
 			        }
 			      ]
 			    },
@@ -32775,39 +33257,6 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "fact_ad_performance_daily_has_entity__measure_engagements_CF": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_ad_performance_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ad_performance_daily": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily"
-			          }
-			        },
-			        "entity__measure.engagements_CF": {
-			          "Target": {
-			            "Entity": "entity__measure.engagements_CF"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ad_performance_daily"
-			            },
-			            "Object": {
-			              "Role": "entity__measure.engagements_CF"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_ad_performance_daily_have_engagements_CF"
-			        }
-			      ]
-			    },
 			    "fact_ad_performance_daily_has_entity__measure_impressions_PY": {
 			      "Binding": {
 			        "ConceptualEntity": "fact_ad_performance_daily"
@@ -32838,39 +33287,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "fact_ad_performance_daily_have_impressions_PY"
-			        }
-			      ]
-			    },
-			    "fact_ad_performance_daily_has_entity__measure_impressions_CF": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_ad_performance_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ad_performance_daily": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily"
-			          }
-			        },
-			        "entity__measure.impressions_CF": {
-			          "Target": {
-			            "Entity": "entity__measure.impressions_CF"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ad_performance_daily"
-			            },
-			            "Object": {
-			              "Role": "entity__measure.impressions_CF"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_ad_performance_daily_have_impressions_CF"
 			        }
 			      ]
 			    },
@@ -32973,39 +33389,6 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "fact_ad_performance_daily_has_entity__measure_conversions_CF": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_ad_performance_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ad_performance_daily": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily"
-			          }
-			        },
-			        "entity__measure.conversions_CF": {
-			          "Target": {
-			            "Entity": "entity__measure.conversions_CF"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ad_performance_daily"
-			            },
-			            "Object": {
-			              "Role": "entity__measure.conversions_CF"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_ad_performance_daily_have_conversions_CF"
-			        }
-			      ]
-			    },
 			    "fact_ad_performance_daily_has_entity__measure_ctr_py": {
 			      "Binding": {
 			        "ConceptualEntity": "fact_ad_performance_daily"
@@ -33105,39 +33488,6 @@ cultureInfo en-US
 			        }
 			      ]
 			    },
-			    "fact_ad_performance_daily_has_entity__measure_ctr_cf": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_ad_performance_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ad_performance_daily": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily"
-			          }
-			        },
-			        "entity__measure.ctr_cf": {
-			          "Target": {
-			            "Entity": "entity__measure.ctr_cf"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ad_performance_daily"
-			            },
-			            "Object": {
-			              "Role": "entity__measure.ctr_cf"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_ad_performance_daily_have_ctr_cf"
-			        }
-			      ]
-			    },
 			    "fact_ad_performance_daily_has_entity__measure_roas_py": {
 			      "Binding": {
 			        "ConceptualEntity": "fact_ad_performance_daily"
@@ -33201,39 +33551,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "fact_ad_performance_daily_have_ROAS_YoY_"
-			        }
-			      ]
-			    },
-			    "fact_ad_performance_daily_has_entity__measure_roas_cf": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_ad_performance_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ad_performance_daily": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily"
-			          }
-			        },
-			        "entity__measure.roas_cf": {
-			          "Target": {
-			            "Entity": "entity__measure.roas_cf"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ad_performance_daily"
-			            },
-			            "Object": {
-			              "Role": "entity__measure.roas_cf"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_ad_performance_daily_have_roas_cf"
 			        }
 			      ]
 			    },
@@ -33630,39 +33947,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "fact_ad_performance_daily_have_clicks_YoY_"
-			        }
-			      ]
-			    },
-			    "fact_ad_performance_daily_has_entity__measure_clicks_CF": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_ad_performance_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ad_performance_daily": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily"
-			          }
-			        },
-			        "entity__measure.clicks_CF": {
-			          "Target": {
-			            "Entity": "entity__measure.clicks_CF"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ad_performance_daily"
-			            },
-			            "Object": {
-			              "Role": "entity__measure.clicks_CF"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_ad_performance_daily_have_clicks_CF"
 			        }
 			      ]
 			    },
@@ -35242,428 +35526,6 @@ cultureInfo en-US
 			          "State": "Generated",
 			          "Weight": 0.99,
 			          "ID": "some_dim_dates_are_weekend_dim_dates"
-			        }
-			      ]
-			    },
-			    "fact_campaign_budget_daily_has_dim_date": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_campaign_budget_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_campaign_budget_daily": {
-			          "Target": {
-			            "Entity": "fact_campaign_budget_daily"
-			          }
-			        },
-			        "dim_date": {
-			          "Target": {
-			            "Entity": "dim_date"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_campaign_budget_daily"
-			            },
-			            "Object": {
-			              "Role": "dim_date"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_campaign_budget_dailies_have_dim_dates"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_date"
-			            },
-			            "Object": {
-			              "Role": "fact_campaign_budget_daily"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_dates_have_fact_campaign_budget_dailies"
-			        }
-			      ]
-			    },
-			    "fact_campaign_budget_daily_has_dim_geo": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_campaign_budget_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_campaign_budget_daily": {
-			          "Target": {
-			            "Entity": "fact_campaign_budget_daily"
-			          }
-			        },
-			        "dim_geo": {
-			          "Target": {
-			            "Entity": "dim_geo"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_campaign_budget_daily"
-			            },
-			            "Object": {
-			              "Role": "dim_geo"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "fact_campaign_budget_dailies_have_dim_geos"
-			        },
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "dim_geo"
-			            },
-			            "Object": {
-			              "Role": "fact_campaign_budget_daily"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "dim_geos_have_fact_campaign_budget_dailies"
-			        }
-			      ]
-			    },
-			    "fact_ad_performance_daily_source_ingested_at_has_date_hierarchy": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_ad_performance_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ad_performance_daily.source_ingested_at": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily.source_ingested_at"
-			          }
-			        },
-			        "fact_ad_performance_daily.source_ingested_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily.source_ingested_at.date_hierarchy"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ad_performance_daily.source_ingested_at"
-			            },
-			            "Object": {
-			              "Role": "fact_ad_performance_daily.source_ingested_at.date_hierarchy"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "source_ingested_at_have_source_ingested_at_date_hierarchy"
-			        }
-			      ]
-			    },
-			    "fact_ad_performance_daily_source_ingested_at_date_hierarchy_has_fact_ad_performance_daily_source_ingested_at_year": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_ad_performance_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ad_performance_daily.source_ingested_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily.source_ingested_at.date_hierarchy"
-			          }
-			        },
-			        "fact_ad_performance_daily.source_ingested_at.year": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily.source_ingested_at.year"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ad_performance_daily.source_ingested_at.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "fact_ad_performance_daily.source_ingested_at.year"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "source_ingested_at_date_hierarchy_have_source_ingested_at_year"
-			        }
-			      ]
-			    },
-			    "fact_ad_performance_daily_source_ingested_at_date_hierarchy_has_fact_ad_performance_daily_source_ingested_at_quarter": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_ad_performance_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ad_performance_daily.source_ingested_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily.source_ingested_at.date_hierarchy"
-			          }
-			        },
-			        "fact_ad_performance_daily.source_ingested_at.quarter": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily.source_ingested_at.quarter"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ad_performance_daily.source_ingested_at.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "fact_ad_performance_daily.source_ingested_at.quarter"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "source_ingested_at_date_hierarchy_have_source_ingested_at_quarter"
-			        }
-			      ]
-			    },
-			    "fact_ad_performance_daily_source_ingested_at_date_hierarchy_has_fact_ad_performance_daily_source_ingested_at_month": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_ad_performance_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ad_performance_daily.source_ingested_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily.source_ingested_at.date_hierarchy"
-			          }
-			        },
-			        "fact_ad_performance_daily.source_ingested_at.month": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily.source_ingested_at.month"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ad_performance_daily.source_ingested_at.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "fact_ad_performance_daily.source_ingested_at.month"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "source_ingested_at_date_hierarchy_have_source_ingested_at_month"
-			        }
-			      ]
-			    },
-			    "fact_ad_performance_daily_source_ingested_at_date_hierarchy_has_fact_ad_performance_daily_source_ingested_at_day": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_ad_performance_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ad_performance_daily.source_ingested_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily.source_ingested_at.date_hierarchy"
-			          }
-			        },
-			        "fact_ad_performance_daily.source_ingested_at.day": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily.source_ingested_at.day"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ad_performance_daily.source_ingested_at.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "fact_ad_performance_daily.source_ingested_at.day"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "source_ingested_at_date_hierarchy_have_source_ingested_at_day"
-			        }
-			      ]
-			    },
-			    "fact_ad_performance_daily_gold_built_at_has_date_hierarchy": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_ad_performance_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ad_performance_daily.gold_built_at": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily.gold_built_at"
-			          }
-			        },
-			        "fact_ad_performance_daily.gold_built_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily.gold_built_at.date_hierarchy"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ad_performance_daily.gold_built_at"
-			            },
-			            "Object": {
-			              "Role": "fact_ad_performance_daily.gold_built_at.date_hierarchy"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "gold_built_at_have_gold_built_at_date_hierarchy"
-			        }
-			      ]
-			    },
-			    "fact_ad_performance_daily_gold_built_at_date_hierarchy_has_fact_ad_performance_daily_gold_built_at_year": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_ad_performance_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ad_performance_daily.gold_built_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily.gold_built_at.date_hierarchy"
-			          }
-			        },
-			        "fact_ad_performance_daily.gold_built_at.year": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily.gold_built_at.year"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ad_performance_daily.gold_built_at.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "fact_ad_performance_daily.gold_built_at.year"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "gold_built_at_date_hierarchy_have_gold_built_at_year"
-			        }
-			      ]
-			    },
-			    "fact_ad_performance_daily_gold_built_at_date_hierarchy_has_fact_ad_performance_daily_gold_built_at_quarter": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_ad_performance_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ad_performance_daily.gold_built_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily.gold_built_at.date_hierarchy"
-			          }
-			        },
-			        "fact_ad_performance_daily.gold_built_at.quarter": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily.gold_built_at.quarter"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ad_performance_daily.gold_built_at.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "fact_ad_performance_daily.gold_built_at.quarter"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "gold_built_at_date_hierarchy_have_gold_built_at_quarter"
-			        }
-			      ]
-			    },
-			    "fact_ad_performance_daily_gold_built_at_date_hierarchy_has_fact_ad_performance_daily_gold_built_at_month": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_ad_performance_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ad_performance_daily.gold_built_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily.gold_built_at.date_hierarchy"
-			          }
-			        },
-			        "fact_ad_performance_daily.gold_built_at.month": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily.gold_built_at.month"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ad_performance_daily.gold_built_at.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "fact_ad_performance_daily.gold_built_at.month"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "gold_built_at_date_hierarchy_have_gold_built_at_month"
-			        }
-			      ]
-			    },
-			    "fact_ad_performance_daily_gold_built_at_date_hierarchy_has_fact_ad_performance_daily_gold_built_at_day": {
-			      "Binding": {
-			        "ConceptualEntity": "fact_ad_performance_daily"
-			      },
-			      "State": "Generated",
-			      "Roles": {
-			        "fact_ad_performance_daily.gold_built_at.date_hierarchy": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily.gold_built_at.date_hierarchy"
-			          }
-			        },
-			        "fact_ad_performance_daily.gold_built_at.day": {
-			          "Target": {
-			            "Entity": "fact_ad_performance_daily.gold_built_at.day"
-			          }
-			        }
-			      },
-			      "Phrasings": [
-			        {
-			          "Attribute": {
-			            "Subject": {
-			              "Role": "fact_ad_performance_daily.gold_built_at.date_hierarchy"
-			            },
-			            "Object": {
-			              "Role": "fact_ad_performance_daily.gold_built_at.day"
-			            }
-			          },
-			          "State": "Generated",
-			          "Weight": 0.99,
-			          "ID": "gold_built_at_date_hierarchy_have_gold_built_at_day"
 			        }
 			      ]
 			    },
